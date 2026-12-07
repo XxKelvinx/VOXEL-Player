@@ -1,0 +1,3 @@
+[submodule "external/LX-VOXEL"]
+	path = external/LX-VOXEL
+	url = https://github.com/XxKelvinx/LX-VOXEL.git
